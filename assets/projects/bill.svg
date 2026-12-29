@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405">
+  <rect width="720" height="405" fill="#e4ded1"/>
+  <path d="M220 36h280v324l-24-12-24 12-24-12-24 12-24-12-24 12-24-12-24 12-24-12-24 12-24-12-24 12z" fill="#f8f6ef"/>
+  <rect x="254" y="70" width="112" height="12" rx="6" fill="#20221e"/>
+  <rect x="254" y="94" width="212" height="6" rx="3" fill="#c9c6bc"/>
+  <path d="M254 125h212M254 158h212M254 191h212M254 224h212" stroke="#d5d1c6" stroke-width="2"/>
+  <rect x="254" y="137" width="88" height="7" rx="3" fill="#bcb9af"/>
+  <rect x="254" y="170" width="112" height="7" rx="3" fill="#bcb9af"/>
+  <rect x="254" y="203" width="98" height="7" rx="3" fill="#bcb9af"/>
+  <rect x="414" y="137" width="52" height="7" rx="3" fill="#788d00"/>
+  <rect x="414" y="170" width="52" height="7" rx="3" fill="#788d00"/>
+  <rect x="414" y="203" width="52" height="7" rx="3" fill="#788d00"/>
+  <rect x="254" y="254" width="212" height="2" fill="#788d00"/>
+  <rect x="254" y="274" width="62" height="9" rx="4" fill="#20221e"/>
+  <rect x="414" y="274" width="52" height="9" rx="4" fill="#20221e"/>
+  <rect x="300" y="311" width="120" height="16" rx="8" fill="#d8ff38"/>
+</svg>
