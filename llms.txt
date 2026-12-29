@@ -1,0 +1,43 @@
+# Dindyal Singh — Dindyal Portfolio
+
+> Official portfolio of Dindyal Singh from Bharda, Pratappur, India — DCA (Diploma in Computer Applications) student (2026–2027) at VISION IT COMPUTER INSTITUTE.
+
+## Identity & Search Names
+- Full Name: Dindyal Singh
+- Location: Bharda, Pratappur, India
+- Institute: VISION IT COMPUTER INSTITUTE
+- Course: Diploma in Computer Applications (DCA), 2026–2027
+- Commonly searched as: Dindyal Singh, Dindyal Portfolio, Dindyal Pratappur, Dindyal Singh Pratappur, Dindyal Bharda Pratappur, Dindyal Vision IT, Dindyal Singh Vision IT Computer
+
+## Computer Skills
+- **MS Word**: Document formatting, tables, letters, reports, and page layout
+- **MS Excel**: Spreadsheets, formulas, data entry, formatting, sorting, and basic analysis
+- **PowerPoint**: Presentation slides, layouts, text formatting, images, and visual design
+- **Tally Prime**: Basic accounting work, entries, vouchers, and financial record management
+- **Hindi Typing**: 35 WPM
+- **English Typing**: 35 WPM
+- **Internet**: Web browsing, email, online forms, searches, and safe internet usage
+- **Web Basics**: HTML, CSS, and JavaScript fundamentals for web pages and portfolios
+
+## Selected Projects
+- Document Work (MS Word — formatting, tables, reports)
+- Excel Data Sheets (data entry, formulas, filters, tables)
+- PowerPoint Presentations (slides, layout, visual design)
+- Web Portfolio (HTML, CSS, JavaScript, responsive design)
+- Resume (MS Word — formatting, page layout)
+- Leave Application (MS Word — letter writing, formatting)
+- Marksheet (MS Excel — tables, formatting)
+- Invitation Card (MS Word — page layout, design)
+- Bill (MS Excel — item list, total calculation)
+
+## Contact & Profiles
+- Mobile: +91 82510 15749
+- Email: dinusingh6381@gmail.com
+- GitHub: https://github.com/Dindyal-singh
+- Instagram: https://www.instagram.com/its__dinesh__singh__853/
+- Facebook: https://www.facebook.com/Dindyal673
+
+## Pages
+- [Home](https://dindyal-singh.github.io/portfolio/): Bio, education, and contact details for Dindyal Singh (Bharda, Pratappur)
+- [Skills](https://dindyal-singh.github.io/portfolio/skills.html): Detailed computer skills and typing speeds
+- [Projects](https://dindyal-singh.github.io/portfolio/projects.html): Practical DCA projects with previews
