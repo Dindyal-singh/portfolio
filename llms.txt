@@ -38,6 +38,6 @@
 - Facebook: https://www.facebook.com/Dindyal673
 
 ## Pages
-- [Home](https://dindyal-singh.github.io/portfolio/): Bio, education, and contact details for Dindyal Singh (Bharda, Pratappur)
-- [Skills](https://dindyal-singh.github.io/portfolio/skills.html): Detailed computer skills and typing speeds
-- [Projects](https://dindyal-singh.github.io/portfolio/projects.html): Practical DCA projects with previews
+- [Home](https://dindyal-singh.vercel.app/): Bio, education, and contact details for Dindyal Singh (Bharda, Pratappur)
+- [Skills](https://dindyal-singh.vercel.app/skills.html): Detailed computer skills and typing speeds
+- [Projects](https://dindyal-singh.vercel.app/projects.html): Practical DCA projects with previews

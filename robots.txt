@@ -20,4 +20,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://dindyal-singh.github.io/portfolio/sitemap.xml
+Sitemap: https://dindyal-singh.vercel.app/sitemap.xml
